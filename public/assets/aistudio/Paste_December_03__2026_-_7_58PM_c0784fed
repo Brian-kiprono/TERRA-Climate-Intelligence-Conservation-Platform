@@ -1,0 +1,1798 @@
+# PROJECT: TERRA — A NEXT-GENERATION CLIMATE INTELLIGENCE, SUSTAINABILITY & CONSERVATION PLATFORM
+
+## THE ULTIMATE FULL-PRODUCT DEVELOPMENT INSTRUCTION
+
+You are not being asked to create a simple website, landing page, UI prototype, or static environmental information page.
+
+You are being commissioned to design, engineer, and deliver a complete, exceptionally sophisticated, production-quality climate intelligence and sustainability platform.
+
+Your task is to build the entire application from beginning to end, using clean, professional, maintainable, secure, highly optimized code.
+
+I want you to take as much time and reasoning as necessary to produce the most complete, polished, reliable, and technically impressive product possible.
+
+Do not rush.
+
+Do not prioritize generating code quickly over generating correct code.
+
+Do not produce a superficial implementation.
+
+Do not stop after creating the homepage.
+
+Do not leave major sections as placeholders.
+
+Do not provide merely a proposed design or a plan. Actually build the working application in the available Google AI Studio project workspace.
+
+Make intelligent decisions independently wherever appropriate.
+
+Your responsibility is to deliver a complete, coherent, functional, beautifully designed, tested, documented, and deployment-ready application.
+
+The finished product should be impressive enough to serve as a flagship professional software engineering and frontend development portfolio project.
+
+---
+
+# 1. PRODUCT VISION
+
+Build TERRA: an original, premium, modern climate intelligence and environmental sustainability platform.
+
+TERRA should bring together:
+
+- Climate awareness.
+- Environmental education.
+- Climate statistics.
+- Environmental data visualization.
+- Conservation initiatives.
+- Sustainability projects.
+- Reforestation programs.
+- Biodiversity protection.
+- Ocean conservation.
+- Wildlife protection.
+- Renewable energy.
+- Climate action campaigns.
+- Environmental storytelling.
+- Impact reporting.
+- Community engagement.
+- Sustainability resources.
+
+The platform should make environmental information understandable, visually engaging, credible, and actionable.
+
+Visitors should be able to discover environmental challenges, explore geographic information, understand climate trends, learn about conservation projects, examine impact reports, and discover ways to participate.
+
+This must feel like a serious environmental technology organization, not a generic environmental blog.
+
+## Inspiration
+
+Use the following as creative references:
+
+PATAGONIA:
+- Authentic environmental storytelling.
+- Beautiful environmental photography.
+- Strong editorial layouts.
+- Genuine sustainability messaging.
+- Meaningful environmental initiatives.
+- A strong connection between content and environmental action.
+
+However, do not copy Patagonia's brand identity, logo, website layouts, wording, or proprietary visual assets.
+
+Create an entirely original brand.
+
+Other creative inspiration may come from premium editorial publications, environmental research organizations, modern data journalism platforms, and high-quality digital product experiences.
+
+The result must have its own personality.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Create a complete original visual identity for TERRA.
+
+The visual direction should combine:
+
+- Premium editorial design.
+- Nature-inspired minimalism.
+- Environmental photography.
+- Modern data visualization.
+- Elegant typography.
+- Sophisticated interface design.
+- Clear information architecture.
+- Beautiful interactive maps.
+- Carefully designed storytelling.
+
+Recommended visual direction:
+
+Primary colors:
+- Deep forest green.
+- Natural off-white.
+- Warm neutral gray.
+- Charcoal.
+- Muted earth tones.
+
+Accent colors:
+- Fresh green.
+- Ocean blue.
+- Soft sand.
+- Restrained warm orange for warnings or environmental alerts.
+
+Use CSS variables for the entire design system.
+
+Typography should be elegant, highly readable, and professionally balanced.
+
+Use a suitable combination of modern sans-serif and editorial serif typography.
+
+Avoid excessive rounded cards, excessive gradients, unnecessary glassmorphism, exaggerated shadows, and generic dashboard aesthetics.
+
+Do not make every section look like a card.
+
+Use whitespace intentionally.
+
+Use strong visual hierarchy.
+
+Use full-width environmental imagery where appropriate.
+
+Use asymmetrical editorial layouts when they improve storytelling.
+
+Use restrained motion.
+
+Every element should have a clear purpose.
+
+The design must feel calm, intelligent, trustworthy, modern, and visually memorable.
+
+# 3. COMPLETE APPLICATION STRUCTURE
+
+Build a complete multi-page application.
+
+The following pages and functionality are required.
+
+## A. HOME — THE MAIN EXPERIENCE
+
+Create an extraordinary homepage.
+
+The first screen should immediately communicate the platform's purpose.
+
+Include:
+
+1. A premium navigation bar.
+2. A striking environmental hero image.
+3. A concise headline about protecting the planet.
+4. A meaningful supporting statement.
+5. A primary Explore Climate Data action.
+6. A secondary Explore Initiatives action.
+7. Carefully designed environmental statistics.
+8. Featured conservation initiatives.
+9. Climate storytelling.
+10. Environmental news or insights.
+11. Sustainability action opportunities.
+12. A beautiful footer.
+
+The hero should use a genuine environmental photograph, not an abstract generic gradient.
+
+Potential imagery:
+
+- Forest landscapes.
+- Mountain ecosystems.
+- Oceans.
+- Wildlife.
+- Reforestation activities.
+- Renewable energy installations.
+- Environmental restoration.
+
+Use high-quality imagery with appropriate image optimization.
+
+The homepage should feel like a premium environmental publication.
+
+Avoid overwhelming visitors with too much information immediately.
+
+## B. CLIMATE INTELLIGENCE
+
+Create a complete climate data exploration section.
+
+Visitors should be able to explore climate indicators through beautiful interactive charts and visualizations.
+
+Include categories such as:
+
+- Global temperature trends.
+- Atmospheric carbon dioxide.
+- Sea level changes.
+- Renewable energy adoption.
+- Forest cover.
+- Deforestation.
+- Biodiversity indicators.
+- Greenhouse gas emissions.
+- Climate anomalies.
+- Precipitation trends where reliable data is available.
+
+Implement:
+
+- Interactive line charts.
+- Bar charts.
+- Area charts.
+- Comparison charts.
+- Geographic visualizations.
+- Time-range selectors.
+- Indicator filters.
+- Region selectors.
+- Explanatory descriptions.
+- Data-source attribution.
+- Last-updated information.
+
+Use Recharts or another lightweight, suitable charting library.
+
+Charts must be responsive and readable on mobile.
+
+When visitors interact with a chart, show useful tooltips and meaningful values.
+
+Every visualization must have context.
+
+Do not present numbers without explaining what they represent.
+
+### Data integrity requirements
+
+This is extremely important.
+
+Never invent real-world climate statistics.
+
+Never present fabricated numbers as live environmental measurements.
+
+Use clearly labeled demonstration datasets if live API access is unavailable.
+
+Clearly distinguish:
+
+- Verified external data.
+- Imported historical data.
+- Demonstration data.
+- Estimated values.
+- User-submitted information.
+
+Provide source attribution for every externally sourced dataset.
+
+Whenever possible, include:
+
+- Dataset name.
+- Source organization.
+- Measurement units.
+- Geographic coverage.
+- Time period.
+- Publication or update date.
+- Data methodology.
+
+Potential data providers and integration sources include:
+
+- NASA.
+- NOAA.
+- Copernicus Climate Change Service.
+- World Bank Climate Data.
+- Global Forest Watch.
+- Our World in Data.
+- Relevant United Nations environmental resources.
+
+Verify API availability, licensing, usage limits, and access requirements before implementing an integration.
+
+Do not assume every provider offers a free unrestricted API.
+
+## C. INTERACTIVE CLIMATE MAP
+
+Create an exceptional interactive environmental map.
+
+This should be one of the platform's most impressive features.
+
+Use a suitable mapping library such as MapLibre GL JS with an appropriate OpenStreetMap-compatible tile provider.
+
+Avoid unnecessary paid mapping dependencies.
+
+The map should support layers for relevant environmental information.
+
+Potential layers:
+
+- Forest cover.
+- Deforestation.
+- Protected areas.
+- Conservation projects.
+- Renewable energy installations.
+- Environmental restoration projects.
+- Biodiversity locations.
+- Climate-related events where reliable data is available.
+
+Include:
+
+- Zoom controls.
+- Pan controls.
+- Layer selection.
+- Geographic search where supported.
+- Marker selection.
+- Project information popups.
+- Region filters.
+- Map legends.
+- Loading states.
+- Error states.
+- Mobile-friendly map controls.
+
+When a user selects a map marker, display a well-designed information panel.
+
+For conservation projects, display:
+
+- Project name.
+- Location.
+- Category.
+- Description.
+- Project status.
+- Relevant impact information.
+- Project images.
+- More information link.
+
+Use actual geographic coordinates where available.
+
+Do not invent environmental event locations.
+
+If external map tiles require a provider key, clearly document it and provide a fallback or local demonstration mode.
+
+Do not allow a missing map API key to break the entire application.
+
+## D. CONSERVATION INITIATIVES
+
+Create a dedicated conservation initiatives directory.
+
+Include categories such as:
+
+- Forest conservation.
+- Ocean conservation.
+- Wildlife protection.
+- Biodiversity.
+- Wetland restoration.
+- Renewable energy.
+- Sustainable agriculture.
+- Waste reduction.
+- Community environmental programs.
+
+Each initiative should have a dedicated detail view or page.
+
+Include:
+
+- Project title.
+- Hero photograph.
+- Project description.
+- Environmental challenge.
+- Project objectives.
+- Location.
+- Implementation approach.
+- Current status.
+- Progress information.
+- Verified impact metrics.
+- Project gallery.
+- Organization or responsible party, where verified.
+- Related initiatives.
+
+Implement category filters and search.
+
+Provide sorting options where appropriate.
+
+Do not invent real partnerships, organizations, project outcomes, or endorsements.
+
+Use clearly labeled sample initiatives when genuine project data has not been supplied.
+
+## E. SUSTAINABILITY PROJECTS DIRECTORY
+
+Create a separate directory for practical sustainability projects.
+
+Include examples of:
+
+- Solar energy installations.
+- Clean cooking.
+- Sustainable farming.
+- Water conservation.
+- Recycling systems.
+- Circular economy.
+- Green buildings.
+- Community cleanups.
+- Reforestation.
+- Ecosystem restoration.
+
+Users should be able to explore projects by:
+
+- Category.
+- Location.
+- Project status.
+- Environmental objective.
+
+Build reusable project detail components.
+
+Provide image galleries.
+
+Make project information easy to update through the content architecture.
+
+## F. ENVIRONMENTAL STORYTELLING AND JOURNAL
+
+Build a beautiful editorial section.
+
+This is not supposed to look like a generic blog.
+
+Create premium editorial experiences featuring:
+
+- Environmental investigations.
+- Climate explainers.
+- Conservation stories.
+- Wildlife stories.
+- Environmental photography.
+- Research summaries.
+- Community success stories.
+- Sustainability guides.
+
+Each article should have:
+
+- Title.
+- Subtitle.
+- Author.
+- Publication date.
+- Reading time.
+- Featured image.
+- Main content.
+- Supporting imagery.
+- Related stories.
+- Source references where relevant.
+
+Use excellent typography and comfortable reading widths.
+
+Provide categories, search, and article navigation.
+
+Use semantic HTML.
+
+Prepare the architecture for a future CMS.
+
+## G. IMPACT REPORTING
+
+Create an interactive impact reporting section.
+
+Showcase measurable environmental results.
+
+Potential indicators:
+
+- Trees planted.
+- Hectares restored.
+- Species protected.
+- Communities supported.
+- Renewable energy capacity supported.
+- Waste recovered.
+- Water conserved.
+
+IMPORTANT:
+
+Only display genuine, verifiable results as actual achievements.
+
+Demonstration figures must be explicitly labeled.
+
+Include:
+
+- Impact summary.
+- Reporting period.
+- Geographic coverage.
+- Measurement methodology.
+- Supporting evidence.
+- Source attribution.
+
+Provide downloadable impact reports when actual reports are available.
+
+Prepare the architecture for PDF report generation or downloadable uploaded documents.
+
+Include charts and geographic breakdowns.
+
+## H. TAKE ACTION
+
+Build an action-oriented section.
+
+Visitors should discover practical ways to participate.
+
+Include:
+
+- Reduce waste.
+- Save water.
+- Support biodiversity.
+- Plant native trees.
+- Adopt sustainable habits.
+- Support conservation programs.
+- Learn about renewable energy.
+- Participate in community projects.
+
+Create practical educational guides.
+
+Make recommendations understandable and realistic.
+
+Do not present unverified environmental claims as scientific facts.
+
+Include clear calls to action.
+
+## I. ABOUT TERRA
+
+Create a professional About page.
+
+Include:
+
+- Platform mission.
+- Vision.
+- Core values.
+- Environmental principles.
+- Approach to scientific integrity.
+- Approach to conservation.
+- Long-term objectives.
+
+Do not invent an organization, registered charity, team, legal status, or organizational history.
+
+Clearly distinguish the platform's mission from any actual legal organization behind it.
+
+## J. CONTACT
+
+Create a complete contact page.
+
+Include:
+
+- Contact information.
+- Contact form.
+- Name.
+- Email.
+- Subject.
+- Message.
+
+Implement:
+
+- Client-side validation.
+- Server-side validation when backend is connected.
+- Accessible error messages.
+- Loading state.
+- Success state.
+- Error state.
+- Spam protection when backend functionality is enabled.
+
+If no email service is configured, provide a genuine email-link fallback.
+
+Never pretend an unconfigured form successfully sends a message.
+
+# 4. USER EXPERIENCE AND INTERFACE
+
+The experience must be polished from beginning to end.
+
+Implement:
+
+- Responsive navigation.
+- Desktop navigation.
+- Mobile navigation drawer.
+- Search interface.
+- Filters.
+- Sorting.
+- Dropdown menus.
+- Modals.
+- Drawers.
+- Tooltips.
+- Tabs.
+- Accordions.
+- Pagination or sensible load-more behavior.
+- Toast notifications.
+- Loading skeletons.
+- Empty states.
+- Error states.
+- Confirmation dialogs.
+- Breadcrumbs where useful.
+
+Create consistent interaction behavior.
+
+Every button must work.
+
+Every link must navigate correctly.
+
+Every form must validate appropriately.
+
+Never display controls that do nothing.
+
+Use subtle hover effects and meaningful transitions.
+
+Avoid excessive animation.
+
+Support keyboard navigation.
+
+Make all important actions accessible.
+
+# 5. IMAGE AND MEDIA STRATEGY
+
+Images are extremely important to this project.
+
+The platform must communicate through real visual storytelling.
+
+Do not build an entire environmental website using text and colored rectangles.
+
+Use beautiful, relevant photography throughout the experience.
+
+Prioritize:
+
+- Authentic forests.
+- Oceans.
+- Wildlife.
+- Mountains.
+- Rivers.
+- Environmental restoration.
+- Sustainable farming.
+- Renewable energy.
+- Conservation workers.
+- Natural ecosystems.
+
+Use a coherent photography style.
+
+Use large editorial images in important sections.
+
+Use image galleries for project details.
+
+Use appropriate image cropping and aspect ratios.
+
+Do not stretch images.
+
+Use responsive image sizing.
+
+Implement:
+
+- Lazy loading.
+- Width and height attributes.
+- Modern image formats.
+- Appropriate compression.
+- Descriptive alt text.
+- Image fallbacks.
+- Loading placeholders.
+
+Use genuine assets with suitable licensing.
+
+Potential sources include Unsplash and other reputable image providers, subject to their licensing terms.
+
+Do not download or reuse copyrighted images without permission.
+
+Do not hotlink random images that may disappear.
+
+Prefer local optimized assets or a properly configured image provider.
+
+Use original image assets where appropriate.
+
+Do not use excessive imagery just to fill empty spaces.
+
+Every photograph must strengthen the story.
+
+# 6. TECHNICAL STACK
+
+Choose a modern, reliable, production-friendly stack.
+
+Recommended architecture:
+
+FRONTEND:
+- React.
+- TypeScript.
+- Vite.
+- React Router.
+- Modern CSS.
+- CSS variables.
+
+VISUALIZATION:
+- Recharts.
+- MapLibre GL JS.
+- Lightweight geographic utilities.
+
+STATE:
+- React state.
+- Zustand only where shared state genuinely requires it.
+
+VALIDATION:
+- Zod.
+
+BACKEND READINESS:
+- Firebase as the preferred optional backend.
+- Firebase Authentication.
+- Cloud Firestore.
+- Firebase Storage.
+- Firebase Security Rules.
+- Cloud Functions only when genuinely required.
+
+If a different backend offers a clearly better technical solution, explain the reason before adopting it.
+
+Do not introduce unnecessary dependencies.
+
+Use compatible stable package versions.
+
+Do not install libraries just because they are popular.
+
+Prefer clean, maintainable code over unnecessary abstraction.
+
+# 7. BACKEND, DATABASE AND STORAGE ARCHITECTURE
+
+This project must be backend-ready from the beginning.
+
+Even if backend credentials are unavailable, architect the application so that backend services can be connected later without rewriting the entire frontend.
+
+Build a proper service layer.
+
+Separate:
+
+- UI components.
+- Business logic.
+- Data access.
+- Authentication.
+- Storage.
+- Validation.
+- External API integrations.
+
+Create interfaces and service adapters.
+
+The application must have two clearly separated operating modes.
+
+## MODE A: LOCAL DEMONSTRATION MODE
+
+The application must work immediately after installation.
+
+No API keys should be required for basic functionality.
+
+Implement:
+
+- Local demonstration datasets.
+- Local content records.
+- Sample projects.
+- Sample articles.
+- Sample initiatives.
+- Sample climate visualizations.
+- Local filtering and search.
+- Functional navigation.
+- Functional charts.
+- Working project detail pages.
+
+Clearly identify demonstration information.
+
+Do not confuse sample data with verified real-world data.
+
+Use a small, organized seed dataset.
+
+## MODE B: CONNECTED PRODUCTION MODE
+
+Prepare the architecture for future integration with Firebase.
+
+Implement the appropriate service interfaces for:
+
+- User authentication.
+- User profiles.
+- Database access.
+- File uploads.
+- Content management.
+- Initiative management.
+- Project management.
+- Article management.
+- Contact submissions.
+- Impact reporting.
+- Saved items.
+
+When Firebase credentials are available, the relevant services should be configurable without rewriting the application.
+
+Use environment variables.
+
+Create:
+
+.env.example
+
+Document every required environment variable.
+
+Never include actual secrets.
+
+Do not place private credentials inside frontend code.
+
+If Firebase is configured, use its official SDK appropriately.
+
+If Firebase is not configured, local mode must remain operational.
+
+Do not mix local demo data with production data without clear separation.
+
+# 8. AUTHENTICATION AND USER MANAGEMENT
+
+Prepare a complete authentication architecture.
+
+Potential future user functionality:
+
+- Register.
+- Sign in.
+- Sign out.
+- Password reset.
+- Email verification.
+- User profile.
+- Profile editing.
+- Saved articles.
+- Saved initiatives.
+- Saved sustainability projects.
+- User preferences.
+
+Provide a professional authentication interface.
+
+If authentication credentials are unavailable, the application must still run without authentication.
+
+Do not simulate real authentication.
+
+Do not claim a user is authenticated merely because a local button was clicked.
+
+Use a clearly labeled demonstration mode if a visual authentication preview is necessary.
+
+When Firebase is connected:
+
+- Use Firebase Authentication.
+- Use secure authentication flows.
+- Enforce authorization on the backend.
+- Validate user ownership.
+- Implement appropriate Firestore security rules.
+- Avoid trusting client-side role information.
+
+Prepare role-based architecture for:
+
+- Public visitor.
+- Registered user.
+- Content editor.
+- Administrator.
+
+Administrative privileges must never be granted based solely on editable frontend state.
+
+# 9. STORAGE AND FILE MANAGEMENT
+
+Prepare storage functionality.
+
+Future supported content:
+
+- Environmental photographs.
+- Project galleries.
+- Article images.
+- Impact reports.
+- PDF documents.
+- Profile images.
+
+Use a clean storage abstraction.
+
+Prepare Firebase Storage integration.
+
+Implement appropriate file validation:
+
+- Allowed MIME types.
+- File size restrictions.
+- Safe filenames.
+- Upload progress.
+- Upload errors.
+- Storage access permissions.
+
+Never allow unrestricted file uploads.
+
+Never assume a file is safe simply because its extension looks correct.
+
+# 10. ADMINISTRATION AND CONTENT MANAGEMENT
+
+Prepare a functional administrative dashboard.
+
+This is important because the platform should eventually be manageable without editing source code.
+
+Create an admin architecture with sections for:
+
+- Dashboard overview.
+- Climate datasets.
+- Conservation initiatives.
+- Sustainability projects.
+- Articles.
+- Impact reports.
+- Media library.
+- Contact submissions.
+- User management.
+- Platform settings.
+
+Create suitable management interfaces.
+
+Include:
+
+- Search.
+- Filters.
+- Tables.
+- Create forms.
+- Edit forms.
+- Delete confirmations.
+- Validation.
+- Loading states.
+- Empty states.
+- Error handling.
+
+If backend functionality is not configured, demonstrate the administrative interface using clearly labeled local demo data.
+
+Do not pretend demo changes are synchronized to a remote database.
+
+Keep admin routes protected when real authentication is implemented.
+
+Use server-side authorization or security rules for actual administrative operations.
+
+# 11. EXTERNAL APIs AND DATA PROVIDERS
+
+I want you to examine which APIs are genuinely necessary.
+
+Do not ask for API keys simply because a feature could theoretically use an API.
+
+First investigate whether the feature can work without one.
+
+Create optional integration adapters for external services.
+
+Potential integrations:
+
+CLIMATE DATA:
+- NASA.
+- NOAA.
+- Copernicus.
+- World Bank.
+- Other credible environmental datasets.
+
+MAPS:
+- MapLibre.
+- OpenStreetMap-compatible tile services.
+- Optional specialized environmental geospatial providers.
+
+IMAGES:
+- Local optimized images.
+- Optional approved image providers.
+
+EMAIL:
+- Optional email delivery provider.
+
+ANALYTICS:
+- Optional privacy-conscious analytics.
+
+For every integration, identify:
+
+1. Whether it requires an API key.
+2. Whether a free tier exists.
+3. Whether there are request limits.
+4. Whether data can be cached.
+5. Whether commercial usage is permitted.
+6. Whether attribution is required.
+7. Whether a backend proxy is necessary.
+8. What happens if the service is unavailable.
+
+If an API is genuinely necessary and cannot be configured independently, ask me for the specific API credentials or approval.
+
+Do not stop building the rest of the platform while waiting for optional API credentials.
+
+Implement a clean fallback.
+
+Never invent API responses.
+
+Never expose secret keys in browser code.
+
+Never make unnecessary paid-service assumptions.
+
+# 12. DATA ACCURACY AND ENVIRONMENTAL CREDIBILITY
+
+This platform must be trustworthy.
+
+Environmental information can influence real decisions.
+
+Therefore:
+
+- Distinguish scientific measurements from opinions.
+- Identify the source of datasets.
+- Explain units.
+- Explain measurement periods.
+- Avoid misleading chart scales.
+- Avoid false precision.
+- Show update dates.
+- Clearly label estimates.
+- Never fabricate environmental statistics.
+- Never invent impact claims.
+- Never imply an organization endorses the platform without permission.
+
+Use appropriate source attribution.
+
+Build a data provenance structure so that each dataset can be traced to its origin.
+
+For example, every climate dataset should be able to store:
+
+- Dataset identifier.
+- Source.
+- Indicator.
+- Unit.
+- Region.
+- Date range.
+- Retrieval date.
+- License.
+- Methodology.
+- Verification status.
+
+# 13. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+Performance is one of the most important requirements.
+
+The platform must look premium without becoming heavy.
+
+Visitors must not experience unnecessary delays, stuttering, excessive loading, or unresponsive interactions.
+
+Do not build an unnecessarily large frontend bundle.
+
+Implement:
+
+- Route-based code splitting.
+- Lazy loading.
+- Dynamic imports where appropriate.
+- Image optimization.
+- Responsive images.
+- Efficient data fetching.
+- Caching.
+- Pagination.
+- Efficient component rendering.
+- Proper memoization where beneficial.
+- Debounced search.
+- Optimized chart rendering.
+- Map initialization only when necessary.
+- Efficient state management.
+
+Do not load every map, chart, image, and page asset on initial load.
+
+Do not load large datasets unnecessarily.
+
+Use smaller datasets for initial visualization and retrieve more when required.
+
+Avoid excessive dependencies.
+
+Avoid unnecessary background requests.
+
+Avoid repeated network calls.
+
+Avoid unnecessary re-renders.
+
+Use a sensible caching strategy.
+
+Optimize images before adding them to the application.
+
+Avoid enormous hero images.
+
+Use lightweight placeholders and skeletons.
+
+Support weaker internet connections gracefully.
+
+## Performance targets
+
+Aim for:
+
+- Excellent Core Web Vitals.
+- Fast first contentful paint.
+- Good Largest Contentful Paint.
+- Low cumulative layout shift.
+- Responsive interactions.
+- Efficient mobile rendering.
+- Reasonable initial JavaScript size.
+
+Target good Lighthouse scores across performance, accessibility, best practices, and SEO.
+
+Measure actual performance.
+
+Do not claim a perfect score without testing.
+
+# 14. SECURITY — THE HIGHEST PRIORITY
+
+Security is non-negotiable.
+
+Treat this as a real production application.
+
+Implement security throughout the architecture.
+
+## Frontend security
+
+- Never expose secrets.
+- Never hardcode private API credentials.
+- Avoid unsafe HTML rendering.
+- Sanitize untrusted content.
+- Validate URLs.
+- Use secure external links.
+- Avoid unnecessary third-party scripts.
+- Prevent accidental data leakage.
+- Avoid storing sensitive information in localStorage.
+- Keep dependencies updated.
+- Avoid unnecessary browser permissions.
+
+## Backend security
+
+When backend functionality is configured:
+
+- Enforce authentication.
+- Enforce authorization.
+- Validate all incoming data.
+- Validate file uploads.
+- Prevent unauthorized writes.
+- Apply rate limiting where appropriate.
+- Protect administrative operations.
+- Apply least-privilege access.
+- Avoid trusting frontend role checks.
+- Handle errors safely.
+
+## Firebase security
+
+Prepare proper Firestore Security Rules and Storage Security Rules.
+
+Do not use unrestricted rules such as allowing every user to read and write everything.
+
+Implement access based on actual ownership, authentication, and roles.
+
+Never place Firebase Admin SDK credentials in frontend code.
+
+Use trusted server-side processes for privileged operations.
+
+## Deployment security
+
+Prepare:
+
+- Content Security Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Configure these carefully so they do not break legitimate resources.
+
+Use HTTPS in production.
+
+Never commit .env files.
+
+Provide .env.example only.
+
+Run dependency vulnerability checks.
+
+Document any remaining security limitations honestly.
+
+# 15. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles wherever applicable.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard accessibility.
+- Visible focus indicators.
+- Proper color contrast.
+- Accessible forms.
+- Screen-reader labels.
+- Appropriate heading hierarchy.
+- Descriptive image alt text.
+- Reduced-motion support.
+- Accessible charts with text summaries.
+- Accessible map alternatives.
+
+Do not make maps the only way to access geographic information.
+
+Provide corresponding lists or tables for important map information.
+
+Do not rely on color alone to communicate environmental status.
+
+# 16. SEO AND CONTENT DISCOVERABILITY
+
+Implement:
+
+- Unique page titles.
+- Meta descriptions.
+- Open Graph tags.
+- Social sharing metadata.
+- Canonical URL support.
+- Sitemap.
+- Robots configuration.
+- Semantic HTML.
+- Structured data where appropriate.
+- Descriptive image alt text.
+- Search-friendly article pages.
+- Clean URLs.
+
+Ensure the important environmental information exists in HTML, not only in charts or JavaScript-generated visual elements.
+
+Prepare the platform for deployment under a custom domain.
+
+# 17. RESPONSIVE DESIGN
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Smartphone.
+
+Do not simply scale the desktop design down.
+
+Design mobile experiences intentionally.
+
+Pay special attention to:
+
+- Navigation.
+- Hero images.
+- Chart responsiveness.
+- Map controls.
+- Tables.
+- Project galleries.
+- Forms.
+- Article reading.
+- Dashboard layouts.
+
+Use responsive CSS and sensible breakpoints.
+
+Prevent horizontal scrolling.
+
+Prevent overlapping content.
+
+Make touch targets comfortable.
+
+Ensure that the application remains usable on ordinary Android devices.
+
+# 18. ERROR HANDLING AND RELIABILITY
+
+The platform must fail gracefully.
+
+Handle:
+
+- Missing API credentials.
+- API failures.
+- Database disconnections.
+- Invalid user input.
+- Missing images.
+- Invalid routes.
+- Upload failures.
+- Authentication errors.
+- Empty search results.
+- Missing datasets.
+- Network interruptions.
+
+Implement:
+
+- Loading states.
+- Empty states.
+- Error states.
+- Retry mechanisms where appropriate.
+- Error boundaries.
+- Useful developer logging.
+- Safe production error messages.
+
+A failed external service must not crash the entire application.
+
+The local demonstration mode should remain usable when optional integrations fail.
+
+# 19. PROJECT STRUCTURE
+
+Create a clean, professional, reasonably compact folder structure.
+
+Do not create hundreds of unnecessary files.
+
+Do not put the entire application in one enormous file.
+
+Use separation of concerns.
+
+Suggested structure:
+
+terra/
+  public/
+    images/
+    icons/
+    fonts/
+    robots.txt/
+    sitemap.xml/
+
+  src/
+    app/
+      App.tsx
+      router.tsx
+      providers/
+
+    components/
+      layout/
+      navigation/
+      ui/
+      forms/
+      feedback/
+
+    pages/
+      Home/
+      Climate/
+      Map/
+      Initiatives/
+      Projects/
+      Journal/
+      Impact/
+      TakeAction/
+      About/
+      Contact/
+      Dashboard/
+      Auth/
+
+    features/
+      climate/
+      maps/
+      conservation/
+      sustainability/
+      storytelling/
+      impact/
+      authentication/
+      administration/
+
+    services/
+      api/
+      climate/
+      maps/
+      firebase/
+      storage/
+      analytics/
+
+    data/
+      demo/
+      datasets/
+      projects/
+      initiatives/
+      articles/
+
+    hooks/
+    stores/
+    schemas/
+    types/
+    utils/
+    styles/
+
+  tests/
+
+  firebase/
+    firestore.rules
+    storage.rules
+    firestore.indexes.json
+
+  .env.example
+  .gitignore
+  README.md
+  LICENSE
+  package.json
+  tsconfig.json
+  vite.config.ts
+
+Improve this structure if necessary, but keep it understandable and maintainable.
+
+# 20. TESTING AND QUALITY ASSURANCE
+
+You must test the actual application.
+
+Use appropriate tools:
+
+- TypeScript.
+- ESLint.
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Test:
+
+- Application startup.
+- Every route.
+- Navigation.
+- Search.
+- Filters.
+- Climate charts.
+- Chart interactions.
+- Map loading.
+- Map fallbacks.
+- Project detail pages.
+- Article pages.
+- Contact form validation.
+- Authentication states.
+- Admin route protection.
+- Responsive layouts.
+- Accessibility.
+- Error handling.
+- Local demonstration mode.
+- Production build.
+
+Run the following checks:
+
+1. Install dependencies.
+2. Run TypeScript checks.
+3. Run ESLint.
+4. Run unit tests.
+5. Run browser tests.
+6. Run production build.
+7. Test the production preview.
+8. Test responsive layouts.
+9. Check browser console errors.
+10. Run dependency security checks.
+
+Fix errors rather than hiding them.
+
+Do not disable TypeScript strict mode to avoid fixing problems.
+
+Do not use excessive any types.
+
+Do not leave broken imports.
+
+Do not leave missing dependencies.
+
+Do not claim successful tests unless they have actually been executed.
+
+# 21. LOCAL DEVELOPMENT AND VS CODE EXPERIENCE
+
+This requirement is extremely important.
+
+I must be able to download or clone the project, open the folder in Visual Studio Code, install dependencies, and start working immediately.
+
+The project must have a straightforward setup.
+
+Prefer a simple development workflow:
+
+npm install
+npm run dev
+
+Also provide:
+
+npm run build
+npm run preview
+npm run lint
+npm run typecheck
+npm run test
+
+Make sure every command exists and works.
+
+Use sensible npm scripts.
+
+Ensure the development server starts without requiring unavailable API credentials.
+
+Provide a helpful startup message.
+
+If configuration is missing, display a useful explanation rather than crashing.
+
+Do not require Docker, Ubuntu, complicated command-line configuration, or paid software for ordinary frontend development.
+
+Make the project work on Windows.
+
+Use cross-platform npm scripts.
+
+# 22. GITHUB READINESS
+
+Prepare the complete repository for GitHub.
+
+Include:
+
+- Proper .gitignore.
+- README.md.
+- LICENSE.
+- .env.example.
+- Clear project structure.
+- Dependency documentation.
+- Setup instructions.
+- Development instructions.
+- Production build instructions.
+
+Do not commit:
+
+- node_modules.
+- .env.
+- Private keys.
+- Firebase service account credentials.
+- Build artifacts unless specifically required.
+- Sensitive data.
+- Local machine configuration.
+
+Ensure the repository is clean and understandable.
+
+# 23. VERCEL AND NETLIFY DEPLOYMENT
+
+The application must be straightforward to deploy to both Vercel and Netlify.
+
+Prepare the necessary configuration.
+
+Implement:
+
+- Correct production build.
+- SPA routing fallback where needed.
+- Asset path handling.
+- Environment variable documentation.
+- Appropriate caching.
+- Security headers.
+- Production error handling.
+- Optimized assets.
+
+Include:
+
+- vercel.json if necessary.
+- netlify.toml if necessary.
+- Appropriate redirect rules.
+- Deployment instructions.
+
+The project must not depend on a development server.
+
+Test the production build locally.
+
+Ensure direct URL access to individual pages works after deployment.
+
+If Firebase is configured, document the required authorized domains and production configuration.
+
+Do not claim that deployment is successful unless it has actually been performed and verified.
+
+# 24. COMPLETE DOCUMENTATION — VERY IMPORTANT
+
+Create an exceptionally detailed README.md.
+
+It must be professional enough for a serious public GitHub repository.
+
+Include:
+
+1. Project title.
+2. Project overview.
+3. Product vision.
+4. Main features.
+5. Screenshots section with clear instructions for adding actual screenshots.
+6. Technology stack.
+7. Architecture overview.
+8. Folder structure.
+9. Prerequisites.
+10. Installation instructions.
+11. Local development instructions.
+12. Windows and VS Code setup.
+13. Environment variables.
+14. Local demonstration mode.
+15. Firebase configuration.
+16. Authentication setup.
+17. Firestore setup.
+18. Storage setup.
+19. Security rules.
+20. External API integration instructions.
+21. Climate data sources.
+22. Map provider configuration.
+23. Image management.
+24. Testing instructions.
+25. Linting instructions.
+26. Production build instructions.
+27. Vercel deployment.
+28. Netlify deployment.
+29. Security considerations.
+30. Performance optimization.
+31. Troubleshooting.
+32. Known limitations.
+33. Future development opportunities.
+34. Contribution guidelines.
+35. License information.
+
+Explain everything clearly.
+
+Write the README as though the person using it is a beginner who has never worked with this particular project.
+
+Include actual commands.
+
+Do not provide commands that do not exist.
+
+Do not document features that have not been implemented.
+
+# 25. DESIGN AND ENGINEERING RULES
+
+Follow these principles throughout the entire application.
+
+DESIGN:
+- Visual hierarchy.
+- Consistent spacing.
+- Premium typography.
+- Excellent imagery.
+- Clear information architecture.
+- Strong contrast.
+- Minimal clutter.
+- Purposeful animation.
+- Responsive layouts.
+
+ENGINEERING:
+- Clean code.
+- Strict TypeScript.
+- Separation of concerns.
+- Reusable components.
+- Centralized configuration.
+- Consistent naming.
+- Proper error handling.
+- No unnecessary dependencies.
+- No duplicated business logic.
+- No unexplained magic values.
+- No enormous components.
+- No dead code.
+- No broken imports.
+
+SECURITY:
+- Least privilege.
+- Safe defaults.
+- Secure configuration.
+- Proper validation.
+- No exposed secrets.
+- Proper authorization.
+- Safe file uploads.
+- Secure database rules.
+
+PERFORMANCE:
+- Lightweight dependencies.
+- Optimized images.
+- Lazy loading.
+- Efficient rendering.
+- Sensible caching.
+- Minimal network requests.
+- No unnecessary processing.
+
+CONTENT:
+- Scientific accuracy.
+- Source attribution.
+- Honest impact reporting.
+- No fabricated statistics.
+- No fake testimonials.
+- No fake partnerships.
+- No misleading claims.
+
+# 26. AUTONOMOUS DEVELOPMENT AND FINAL DELIVERY
+
+I want you to complete this project in the available workspace, not merely explain how I could build it.
+
+You have permission to make sensible architectural, design, and implementation decisions independently.
+
+Take as much time as necessary to inspect, reason, implement, verify, refine, and improve the product.
+
+Do not stop at a basic MVP.
+
+Build the complete frontend and all functionality that can genuinely operate without external credentials.
+
+Build the backend integration architecture and actual configuration files, security rules, service adapters, data models, and setup documentation needed for future connections.
+
+Where external services require credentials, implement the integration points and clearly document the exact missing configuration.
+
+Do not block the rest of the application because one optional service is unavailable.
+
+Do not ask unnecessary questions.
+
+If an API is essential, identify exactly which API, why it is required, whether a free option exists, and what configuration is needed.
+
+If an API is optional, continue without it.
+
+Use local demonstration data where necessary, clearly labeled.
+
+Before declaring completion:
+
+- Inspect the complete project.
+- Check every page.
+- Check every important interaction.
+- Check every import.
+- Check every dependency.
+- Check all routes.
+- Check mobile responsiveness.
+- Check accessibility.
+- Check security.
+- Check local startup.
+- Check production build.
+- Check deployment configuration.
+- Check README accuracy.
+
+Fix every issue you can reproduce.
+
+Do not leave TODO comments for core features.
+
+Do not use fake buttons.
+
+Do not use fake API calls.
+
+Do not use fake authentication.
+
+Do not use fake statistics presented as real.
+
+Do not leave unfinished sections simply because the project is large.
+
+# 27. FINAL ACCEPTANCE CRITERIA
+
+The project will be considered complete only when the following conditions are satisfied:
+
+[ ] A complete, premium homepage exists.
+
+[ ] All major application pages are implemented.
+
+[ ] Climate intelligence visualizations work.
+
+[ ] The interactive environmental map works or has a functional fallback.
+
+[ ] Conservation initiatives can be explored.
+
+[ ] Sustainability projects can be explored.
+
+[ ] Environmental articles can be read.
+
+[ ] Impact reporting works.
+
+[ ] Search and filters work.
+
+[ ] Contact validation works.
+
+[ ] The local demonstration mode works without API credentials.
+
+[ ] The backend architecture is prepared.
+
+[ ] Firebase integration is properly structured.
+
+[ ] Authentication architecture is implemented.
+
+[ ] Storage architecture is implemented.
+
+[ ] Administrative functionality is prepared and usable in its supported mode.
+
+[ ] Security rules are provided where applicable.
+
+[ ] Responsive layouts work.
+
+[ ] Accessibility has been addressed.
+
+[ ] Images are optimized.
+
+[ ] Performance has been tested.
+
+[ ] TypeScript checks pass.
+
+[ ] Linting passes.
+
+[ ] Tests pass.
+
+[ ] Production build succeeds.
+
+[ ] VS Code setup works.
+
+[ ] Windows development is supported.
+
+[ ] GitHub repository preparation is complete.
+
+[ ] Vercel deployment is prepared.
+
+[ ] Netlify deployment is prepared.
+
+[ ] Detailed README is complete.
+
+[ ] No known critical errors remain.
+
+Report any feature that cannot be verified or requires external configuration.
+
+---
+
+# 28. THE FINAL CREATIVE INSTRUCTION
+
+I want you to create something extraordinary.
+
+Do not build another generic environmental website.
+
+Create a platform that makes people want to explore, learn, understand, and participate.
+
+The platform should combine the emotional power of environmental photography, the clarity of scientific data, the usefulness of modern digital tools, and the sophistication of premium software engineering.
+
+The design must be exceptional.
+
+The engineering must be clean.
+
+The code must be maintainable.
+
+The application must be lightweight.
+
+The security must be deliberate.
+
+The data must be trustworthy.
+
+The user experience must be intuitive.
+
+The documentation must be comprehensive.
+
+The deployment must be straightforward.
+
+The application must work locally immediately, even when external integrations have not yet been configured.
+
+Make your own professional decisions about everything that has not been explicitly specified.
+
+Prioritize the quality of the final product over speed.
+
+Do not stop after presenting a plan.
+
+Do not wait for approval between development stages.
+
+Work continuously through the complete implementation in the available environment, verifying each major part as you go.
+
+If you reach an actual environment limitation, explain it honestly and complete everything else that is possible.
+
+At the end, provide a concise but comprehensive delivery report containing:
+
+1. What has been built.
+2. All implemented pages.
+3. All functional features.
+4. Backend readiness.
+5. External APIs that are required or optional.
+6. Security measures implemented.
+7. Tests actually executed and their results.
+8. Production build status.
+9. Exact instructions for running locally in VS Code.
+10. Exact instructions for pushing to GitHub.
+11. Vercel deployment instructions.
+12. Netlify deployment instructions.
+13. Any remaining configuration requirements.
+
+THE ULTIMATE OBJECTIVE:
+
+Deliver a complete, original, visually stunning, scientifically responsible, lightweight, secure, professional-grade climate and sustainability platform that is ready to become a serious public-facing product and a flagship GitHub portfolio project.
+
+BUILD THE ACTUAL PRODUCT. DO NOT JUST DESCRIBE IT.

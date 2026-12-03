@@ -1,0 +1,78 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isEditorOrAdmin() {
+      return isSignedIn() && (
+        request.auth.token.admin == true ||
+        request.auth.token.editor == true
+      );
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.admin == true;
+    }
+
+    match /initiatives/{docId} {
+      allow read: if true;
+      allow create, update, delete: if isEditorOrAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 5
+        && request.resource.data.title.size() <= 140;
+    }
+
+    match /projects/{docId} {
+      allow read: if true;
+      allow create, update, delete: if isEditorOrAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 5;
+    }
+
+    match /articles/{docId} {
+      allow read: if true;
+      allow create, update, delete: if isEditorOrAdmin()
+        && request.resource.data.title is string
+        && request.resource.data.title.size() >= 8;
+    }
+
+    match /climate_datasets/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /impact_reports/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /users/{userId} {
+      allow read, create, update: if isOwner(userId)
+        && !('role' in request.resource.data);
+      allow delete: if isOwner(userId) || isAdmin();
+    }
+
+    match /contact_submissions/{submissionId} {
+      allow create: if request.resource.data.keys().hasAll(['name', 'email', 'subject', 'category', 'message'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 120
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 160
+        && request.resource.data.message is string
+        && request.resource.data.message.size() >= 20
+        && request.resource.data.message.size() <= 4000;
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,42 @@
+:root {
+  /* 60% Neutral Canvas */
+  --terra-bg-canvas: #F8F7F3;
+  --terra-bg-surface: #FFFFFF;
+  --terra-bg-elevated: #EFECE5;
+  --terra-bg-muted: #E6E2D8;
+
+  /* 30% Structural Surfaces & Typography */
+  --terra-ink-primary: #1B201E;
+  --terra-ink-secondary: #48524D;
+  --terra-ink-muted: #67716B;
+  --terra-border-hairline: rgba(27, 32, 30, 0.11);
+  --terra-border-strong: rgba(27, 32, 30, 0.22);
+
+  /* 10% Intentional Brand & Scientific Accents */
+  --terra-forest-deep: #1B4332;
+  --terra-forest-mid: #2D6A4F;
+  --terra-forest-soft: #E7F0EB;
+  --terra-ocean-blue: #1D4E68;
+  --terra-ocean-soft: #E5EFF4;
+  --terra-earth-sand: #8C6D46;
+  --terra-earth-soft: #F3EDE3;
+  --terra-alert-amber: #B45309;
+  --terra-alert-soft: #FEF3C7;
+
+  /* Typography */
+  --terra-font-display: 'Fraunces', Georgia, Cambria, serif;
+  --terra-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --terra-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --terra-container-max: 1240px;
+  --terra-reading-max: 68ch;
+  --terra-radius-sm: 4px;
+  --terra-radius-md: 8px;
+  --terra-radius-lg: 12px;
+
+  /* Motion */
+  --terra-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --terra-duration-fast: 160ms;
+  --terra-duration-normal: 240ms;
+}

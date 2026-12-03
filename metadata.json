@@ -1,0 +1,6 @@
+{
+  "name": "TERRA — Climate Intelligence & Conservation Platform",
+  "description": "Explore climate data, interactive environmental maps, conservation initiatives, sustainability projects, and impact reporting on TERRA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
